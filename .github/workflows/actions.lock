@@ -13,7 +13,7 @@ workflows:
     '.github/workflows/release.yaml':
         - 'actions/checkout@v6.1.0'
         - 'actions/setup-java@v5.7.0'
-        - 'ffurrer2/extract-release-notes@v2.3.0'
+        - 'ffurrer2/extract-release-notes@v3.1.0'
         - 'reactivecircus/android-emulator-runner@v2.38.0'
         - 'softprops/action-gh-release@v2.6.2'
 dependencies:
@@ -27,9 +27,9 @@ dependencies:
         commit: 'sha1-b6effb05e454b25005698d916606bdc6ffcbf961'
         owner_id: 44036562
         repo_id: 196057608
-    'ffurrer2/extract-release-notes@v2.3.0':
-        ref: 'v2.3.0'
-        commit: 'sha1-cae32133495112d23e3569ad04fef240ba4e7bc8'
+    'ffurrer2/extract-release-notes@v3.1.0':
+        ref: 'v3.1.0'
+        commit: 'sha1-273da39a24fb7db106a35526c8162815faffd31d'
         owner_id: 18243954
         repo_id: 236301928
     'gradle/actions@v5.0.2':
