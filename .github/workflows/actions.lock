@@ -9,7 +9,7 @@ workflows:
         - 'reactivecircus/android-emulator-runner@v2.38.0'
     '.github/workflows/gradle-wrapper.yaml':
         - 'actions/checkout@v6.1.0'
-        - 'gradle/actions@v5.0.2'
+        - 'gradle/actions@v6.5.0'
     '.github/workflows/release.yaml':
         - 'actions/checkout@v6.1.0'
         - 'actions/setup-java@v5.7.0'
@@ -32,9 +32,9 @@ dependencies:
         commit: 'sha1-cae32133495112d23e3569ad04fef240ba4e7bc8'
         owner_id: 18243954
         repo_id: 236301928
-    'gradle/actions@v5.0.2':
-        ref: 'v5.0.2'
-        commit: 'sha1-0723195856401067f7a2779048b490ace7a47d7c'
+    'gradle/actions@v6.5.0':
+        ref: 'v6.5.0'
+        commit: 'sha1-9de80aa3c95575db3e2f0b073e31fbed0151b9b6'
         owner_id: 124156
         repo_id: 743626948
     'reactivecircus/android-emulator-runner@v2.38.0':
