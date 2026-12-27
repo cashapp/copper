@@ -15,7 +15,7 @@ workflows:
         - 'actions/setup-java@v5.7.0'
         - 'ffurrer2/extract-release-notes@v2.3.0'
         - 'reactivecircus/android-emulator-runner@v2.38.0'
-        - 'softprops/action-gh-release@v2.6.2'
+        - 'softprops/action-gh-release@v3.1.1'
     '.github/workflows/verify-actions-lock.yml':
         - 'actions/checkout@v6.1.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
@@ -50,8 +50,8 @@ dependencies:
         commit: 'sha1-a421e43855164a8197daf9d8d40fe71c6996bb0d'
         owner_id: 51352484
         repo_id: 219782401
-    'softprops/action-gh-release@v2.6.2':
-        ref: 'v2.6.2'
-        commit: 'sha1-3bb12739c298aeb8a4eeaf626c5b8d85266b0e65'
+    'softprops/action-gh-release@v3.1.1':
+        ref: 'v3.1.1'
+        commit: 'sha1-4b16ca36ffa01f3b44351ceb81325d21f48602d5'
         owner_id: 2242
         repo_id: 204253808
